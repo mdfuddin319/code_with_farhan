@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Walletone POS",
+    "description": "Modern POS dashboard with role-based access and charts.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop",
+    "link": "#"
+  },
+  {
+    "title": "Analytics Hub",
+    "description": "Realtime metrics, anomaly alerts, and reporting.",
+    "image": "https://images.unsplash.com/photo-1551281044-8af0a77fc275?q=80&w=1200&auto=format&fit=crop",
+    "link": "#"
+  },
+  {
+    "title": "E-commerce Revamp",
+    "description": "Microfrontends, blazing performance, and A/B tested UX.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop",
+    "link": "#"
+  }
+]

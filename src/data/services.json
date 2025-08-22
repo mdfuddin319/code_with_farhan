@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Strategy & Planning",
+    "desc": "Collaborative workshops, structured IA (Information Architecture), and clear project roadmaps to set the foundation for success.",
+    "icon": "🧭"
+  },
+  {
+    "title": "UX/UI Design",
+    "desc": "User-centric wireframes and refined UI design that prioritizes clarity, accessibility, and brand identity across devices.",
+    "icon": "🎨"
+  },
+  {
+    "title": "Development",
+    "desc": "Robust web development using React, Node.js, PHP, and WordPress — tailored for performance, flexibility, and scalability.",
+    "icon": "🧩"
+  },
+  {
+    "title": "E-commerce",
+    "desc": "Custom storefronts and headless commerce solutions built for fast, secure, and seamless online shopping experiences.",
+    "icon": "🛒"
+  },
+  {
+    "title": "Security & Auth",
+    "desc": "Implementing JWT, OAuth, RBAC and best practices to safeguard your app’s data, users, and access points.",
+    "icon": "🔐"
+  },
+  {
+    "title": "Performance & SEO",
+    "desc": "Optimizing code and content to consistently hit 95+ scores in Google Lighthouse for speed, accessibility, and SEO.",
+    "icon": "⚡"
+  }
+]
